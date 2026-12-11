@@ -671,6 +671,9 @@ Each element has the form (DISPLAY . MODEL)."
 	agent-shell-context-sources '(region files error line)
 	;; Prefer the compose/viewport flow over raw shell insertion.
 	agent-shell-prefer-viewport-interaction nil
+	agent-shell-display-action
+	'((display-buffer-reuse-window display-buffer-same-window)
+	  (reusable-frames . visible))
 	;; Show context pressure in long-running coding sessions.
 	agent-shell-show-context-usage-indicator 'detailed
 	agent-shell-show-usage-at-turn-end t)
